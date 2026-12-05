@@ -3,11 +3,11 @@
     "id": "01JMDK9XYNY6RXSED6SDWW50WY",
     "name": "OpenAI",
     "url": "https://status.openai.com/",
-    "updated_at": "2026-12-05T00:29:23Z"
+    "updated_at": "2026-12-04T19:40:22Z"
   },
   "status": {
-    "description": "Partial System Degradation",
-    "indicator": "minor"
+    "description": "All Systems Operational",
+    "indicator": "none"
   },
   "components": [
     {
@@ -31,7 +31,7 @@
     {
       "id": "01M3Q6W0264T1RJS1YEM47CAQJ",
       "name": "Agents",
-      "status": "degraded_performance",
+      "status": "operational",
       "created_at": "2026-09-29T18:29:41Z",
       "updated_at": "2026-10-16T20:01:40Z",
       "position": 2,
@@ -237,54 +237,6 @@
     }
   ],
   "incidents": [
-    {
-      "id": "01M91KSA0G2CSC3N9HSRBXSWJC",
-      "name": "Elevated error rates in the Agents API",
-      "status": "monitoring",
-      "created_at": "2026-12-04T22:46:18Z",
-      "updated_at": "2026-12-05T00:29:23Z",
-      "monitoring_at": "2026-12-05T00:29:23Z",
-      "impact": "minor",
-      "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
-      "incident_updates": [
-        {
-          "id": "01M91SP1YDJ67VXKB5V987CB77",
-          "body": "We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.",
-          "created_at": "2026-12-05T00:29:23Z",
-          "display_at": "2026-12-05T00:29:23Z",
-          "incident_id": "01M91KSA0G2CSC3N9HSRBXSWJC",
-          "status": "monitoring",
-          "updated_at": "2026-12-05T00:29:23Z"
-        },
-        {
-          "id": "01M91Q904GBBXCJ03EPFCGQ1KR",
-          "body": "We’re continuing to investigate elevated error rates in the Agents API. We’ll update as we know more.",
-          "created_at": "2026-12-04T23:47:18Z",
-          "display_at": "2026-12-04T23:47:18Z",
-          "incident_id": "01M91KSA0G2CSC3N9HSRBXSWJC",
-          "status": "investigating",
-          "updated_at": "2026-12-04T23:47:18Z"
-        },
-        {
-          "id": "01M91NGKERVRN65QWEB1DM3EVG",
-          "body": "We’re continuing to investigate elevated error rates in the Agents API. We’ll update as we know more.",
-          "created_at": "2026-12-04T23:16:30Z",
-          "display_at": "2026-12-04T23:16:30Z",
-          "incident_id": "01M91KSA0G2CSC3N9HSRBXSWJC",
-          "status": "investigating",
-          "updated_at": "2026-12-04T23:16:30Z"
-        },
-        {
-          "id": "01M91KSA0G4PVJJKDERQVP2HHF",
-          "body": "We’re investigating elevated error rates affecting requests to the Agents API.",
-          "created_at": "2026-12-04T22:46:18Z",
-          "display_at": "2026-12-04T22:46:18Z",
-          "incident_id": "01M91KSA0G2CSC3N9HSRBXSWJC",
-          "status": "investigating",
-          "updated_at": "2026-12-04T22:46:18Z"
-        }
-      ]
-    },
     {
       "id": "01M917EE0Y1DMFPWYC5PNV4KP1",
       "name": "Intermittent errors starting and resuming Codex Cloud tasks",
