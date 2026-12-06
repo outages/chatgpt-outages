@@ -3,11 +3,11 @@
     "id": "01JMDK9XYNY6RXSED6SDWW50WY",
     "name": "OpenAI",
     "url": "https://status.openai.com/",
-    "updated_at": "2026-12-04T19:40:22Z"
+    "updated_at": "2026-12-06T01:34:55Z"
   },
   "status": {
-    "description": "All Systems Operational",
-    "indicator": "none"
+    "description": "Partial System Degradation",
+    "indicator": "minor"
   },
   "components": [
     {
@@ -148,7 +148,7 @@
     {
       "id": "01JMXBNJXG1S2D9V65P1ZZTD94",
       "name": "Login",
-      "status": "operational",
+      "status": "degraded_performance",
       "created_at": "2025-02-25T01:31:15Z",
       "updated_at": "2026-10-16T20:01:40Z",
       "position": 15,
@@ -237,6 +237,26 @@
     }
   ],
   "incidents": [
+    {
+      "id": "01M94FTRJS73YW2AP7XEB4WSES",
+      "name": "Delayed sign-in verification in ChatGPT",
+      "status": "identified",
+      "created_at": "2026-12-06T01:34:55Z",
+      "updated_at": "2026-12-06T01:34:55Z",
+      "impact": "minor",
+      "page_id": "01JMDK9XYNY6RXSED6SDWW50WY",
+      "incident_updates": [
+        {
+          "id": "01M94FTRJS5V76V982JYF2W3CA",
+          "body": "We have identified that some users may have trouble signing in to ChatGPT because push notifications for multi-factor authentication are delayed or fail to arrive.\n\nWe are working on implementing a mitigation.",
+          "created_at": "2026-12-06T01:34:55Z",
+          "display_at": "2026-12-06T01:34:55Z",
+          "incident_id": "01M94FTRJS73YW2AP7XEB4WSES",
+          "status": "identified",
+          "updated_at": "2026-12-06T01:34:55Z"
+        }
+      ]
+    },
     {
       "id": "01M917EE0Y1DMFPWYC5PNV4KP1",
       "name": "Intermittent errors starting and resuming Codex Cloud tasks",
